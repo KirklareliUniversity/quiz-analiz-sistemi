@@ -88,4 +88,4 @@ Raporlama: Sınav sonuçları için PDF veya Excel çıktı alma özelliği ekle
 Modern Arayüz: JavaFX CSS dosyaları geliştirilerek daha modern bir görünüm sağlanabilir.
 
 Hazırlayanlar
-Türker ,Semih ,Yunus ,Emre
+Türker ,Semih ,Yunus ,Yunus Emre
